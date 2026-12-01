@@ -3,10 +3,13 @@
 
 # wrpkafka
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/wrpkafka](https://github.com/rdkcentral/wrpkafka).
+> Please open issues and pull requests there.
+
 A high-performance Go library for publishing [WRP](https://github.com/xmidt-org/wrp-go) messages to Apache Kafka.
 
-[![Build Status](https://github.com/xmidt-org/wrpkafka/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/wrpkafka/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/wrpkafka/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/wrpkafka?branch=main)
 [![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/wrpkafka)](https://goreportcard.com/report/github.com/xmidt-org/wrpkafka)
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/wrpkafka/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/wrpkafka.svg)](https://github.com/xmidt-org/wrpkafka/releases)
