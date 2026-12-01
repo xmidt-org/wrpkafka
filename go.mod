@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrpkafka instead.
 module github.com/xmidt-org/wrpkafka
 
 go 1.26.5
